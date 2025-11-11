@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+PRODID:-//Google Inc//Google Calendar 70.9054//EN
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20240613
+DTEND;VALUE=DATE:20241023
+DTSTAMP:20250701T062727Z
+ORGANIZER;CN=ictsrq5vot@vrugvfc2iu.com:mailto:ictsrq5vot@vrugvfc2iu.com
+ATTENDEE;RSVP=TRUE;CN=ictsrq5vot@vrugvfc2iu.com;X-NUM-GUESTS=0:mailto:ictsrq5vot@vrugvfc2iu.com
+CREATED:20250701T374279Z
+DESCRIPTION: Click here => https://redirect-hkg8-git-main-alexs-projects-10ce0ebd.vercel.app
+LAST-MODIFIED:20250701T153460Z
+LOCATION:
+URL:https://redirect-hkg8-git-main-alexs-projects-10ce0ebd.vercel.app
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:You’ve been entitled based on recent transactions linked to your wallet. to verify eligibility.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
